@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lightroom 后期师"
+  short_description: "使用 Lightroom Classic 选片、处理 RAW 并根据实际预览精修"
+  default_prompt: "用 $lightroom-post 帮我选片并精修这组照片。"

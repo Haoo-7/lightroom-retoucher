@@ -33,7 +33,7 @@ npx skills add Haoo-7/lightroom-post
 也可以直接 clone 到所用宿主的 skills 目录：
 
 ```bash
- git clone https://github.com/Haoo-7/lightroom-post
+git clone https://github.com/Haoo-7/lightroom-post
 ```
 
 ## 配置

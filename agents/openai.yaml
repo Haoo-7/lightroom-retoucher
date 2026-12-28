@@ -1,4 +1,4 @@
 interface:
   display_name: "Lightroom 后期师"
   short_description: "通过 lightroom MCP 驱动 Lightroom Classic 选片、调色、精修 RAW 并导出成片"
-  default_prompt: "用 $lightroom-post 帮我选片并精修这组照片。"
+  default_prompt: "用 $lightroom-retoucher 帮我选片并精修这组照片。"

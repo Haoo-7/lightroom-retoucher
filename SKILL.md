@@ -1,5 +1,5 @@
 ---
-name: lightroom-post
+name: lightroom-retoucher
 description: 用 Lightroom Classic 和 lightroom MCP 替用户选片、调色、精修 RAW、比较版本并导出成片。用户说帮我修图、挑片、调色、套色或导出这组照片时使用。普通摄影问答、图片生成、手机滤镜和 Capture One 流程不要调用。
 compatibility: 需要 Lightroom Classic 桌面版与 lightroom MCP（npm @mskalski/lightroom-mcp）。服务默认只开 core 工具集，改色与局部遮罩要另开 develop 和 masks。AI 遮罩、去噪与 Point Color 有最低版本门槛。
 metadata:

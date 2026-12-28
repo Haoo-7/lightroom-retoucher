@@ -1,4 +1,4 @@
-# lightroom-post
+# lightroom-retoucher
 
 把 Lightroom Classic 变成一个能被 Agent 驱动的后期工作台：选片、调色、精修 RAW、比较版本、导出成片，全部通过 `lightroom` MCP 完成，改动留在 Lightroom 里可以继续调整。
 
@@ -21,19 +21,19 @@
 把这个仓库地址发给你的 Agent，说"装这个 Skill"：
 
 ```text
-https://github.com/Haoo-7/lightroom-post
+https://github.com/Haoo-7/lightroom-retoucher
 ```
 
 ### 用命令行安装
 
 ```bash
-npx skills add Haoo-7/lightroom-post
+npx skills add Haoo-7/lightroom-retoucher
 ```
 
 也可以直接 clone 到所用宿主的 skills 目录：
 
 ```bash
-git clone https://github.com/Haoo-7/lightroom-post
+git clone https://github.com/Haoo-7/lightroom-retoucher
 ```
 
 ## 配置
@@ -107,7 +107,7 @@ npx -y @mskalski/lightroom-mcp install-plugin
 ## 目录结构
 
 ```text
-lightroom-post/
+lightroom-retoucher/
 ├── SKILL.md                  # 主流程：路线判断、六步精修、停止条件
 ├── references/
 │   ├── setup.md              # MCP 安装、工具集、版本门槛、连接排障
